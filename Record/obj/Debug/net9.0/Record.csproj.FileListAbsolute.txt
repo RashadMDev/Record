@@ -1,0 +1,14 @@
+/Users/rashad/Desktop/Record/Record/bin/Debug/net9.0/Record
+/Users/rashad/Desktop/Record/Record/bin/Debug/net9.0/Record.deps.json
+/Users/rashad/Desktop/Record/Record/bin/Debug/net9.0/Record.runtimeconfig.json
+/Users/rashad/Desktop/Record/Record/bin/Debug/net9.0/Record.dll
+/Users/rashad/Desktop/Record/Record/bin/Debug/net9.0/Record.pdb
+/Users/rashad/Desktop/Record/Record/obj/Debug/net9.0/Record.GeneratedMSBuildEditorConfig.editorconfig
+/Users/rashad/Desktop/Record/Record/obj/Debug/net9.0/Record.AssemblyInfoInputs.cache
+/Users/rashad/Desktop/Record/Record/obj/Debug/net9.0/Record.AssemblyInfo.cs
+/Users/rashad/Desktop/Record/Record/obj/Debug/net9.0/Record.csproj.CoreCompileInputs.cache
+/Users/rashad/Desktop/Record/Record/obj/Debug/net9.0/Record.dll
+/Users/rashad/Desktop/Record/Record/obj/Debug/net9.0/refint/Record.dll
+/Users/rashad/Desktop/Record/Record/obj/Debug/net9.0/Record.pdb
+/Users/rashad/Desktop/Record/Record/obj/Debug/net9.0/Record.genruntimeconfig.cache
+/Users/rashad/Desktop/Record/Record/obj/Debug/net9.0/ref/Record.dll
